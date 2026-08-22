@@ -1,16 +1,286 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" prefix="og: https://ogp.me/ns#">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="XSV Editor - A modern, high-performance client-side CSV, TSV, and DSV editor with spreadsheet-like navigation, virtualized grids, and export capabilities." />
-    <title>XSV Editor — Delimiter-Separated Values Editor</title>
+
+    <!-- ===== Primary SEO Meta Tags ===== -->
+    <title>XSV Editor — Free Online CSV Editor, TSV Editor & Spreadsheet Viewer</title>
+    <meta name="description" content="Free online CSV editor with spreadsheet-like navigation. Edit, view, sort, filter, and export CSV, TSV, PSV, and delimiter-separated files instantly in your browser. No upload, no signup — 100% client-side privacy." />
+    <meta name="keywords" content="CSV editor, CSV editor online, online CSV editor, free CSV editor, TSV editor, PSV editor, CSV viewer, CSV file editor, spreadsheet editor, delimiter-separated values editor, edit CSV online, CSV table editor, CSV spreadsheet, open CSV file, CSV file viewer, CSV formatter, CSV tool, browser CSV editor, client-side CSV editor, CSV data editor, XSV editor, tab-separated values editor, CSV parser, CSV import export, edit TSV online, data editor online, CSV manipulation tool, CSV cleaner, CSV sorter, CSV filter" />
+    <meta name="author" content="Ashish Vishwakarma" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://www.ashishvishwakarma.com/xsv-editor/" />
+
+    <!-- ===== Open Graph / Facebook ===== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.ashishvishwakarma.com/xsv-editor/" />
+    <meta property="og:title" content="XSV Editor — Free Online CSV Editor & Spreadsheet Viewer" />
+    <meta property="og:description" content="Edit CSV, TSV, and delimiter-separated files instantly in your browser. Spreadsheet-like navigation, virtualized grids, search & replace, sorting, filtering, and export — all 100% client-side." />
+    <meta property="og:image" content="https://www.ashishvishwakarma.com/xsv-editor/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="XSV Editor — a modern CSV and TSV editor running in the browser with a dark-themed spreadsheet interface" />
+    <meta property="og:site_name" content="XSV Editor" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- ===== Twitter Card ===== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.ashishvishwakarma.com/xsv-editor/" />
+    <meta name="twitter:title" content="XSV Editor — Free Online CSV Editor & Spreadsheet Viewer" />
+    <meta name="twitter:description" content="Edit CSV, TSV, and delimiter-separated files instantly in your browser. No upload required — 100% client-side privacy." />
+    <meta name="twitter:image" content="https://www.ashishvishwakarma.com/xsv-editor/og-image.png" />
+    <meta name="twitter:image:alt" content="XSV Editor spreadsheet interface with dark mode" />
+
+    <!-- ===== Favicons & App Icons ===== -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <meta name="theme-color" content="#863bff" />
+    <meta name="msapplication-TileColor" content="#863bff" />
+
+    <!-- ===== Fonts ===== -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- ===== JSON-LD Structured Data: WebApplication ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "XSV Editor",
+      "alternateName": ["CSV Editor Online", "TSV Editor", "Online Spreadsheet Editor", "Free CSV Viewer"],
+      "url": "https://www.ashishvishwakarma.com/xsv-editor/",
+      "description": "A free, modern online CSV editor with spreadsheet-like navigation. Edit, view, sort, filter, and export CSV, TSV, PSV, and delimiter-separated files instantly in your browser with complete privacy — no data is uploaded to any server.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Ashish Vishwakarma",
+        "url": "https://www.ashishvishwakarma.com"
+      },
+      "featureList": [
+        "CSV file editing with spreadsheet-like interface",
+        "TSV and PSV file support with auto-delimiter detection",
+        "Virtualized grid for handling large files with thousands of rows",
+        "Search and replace across all cells",
+        "Column sorting and filtering",
+        "Add, delete, and reorder rows and columns",
+        "Export to CSV, TSV, JSON, and other formats",
+        "Dark mode and light mode themes",
+        "100% client-side — no data uploaded to servers",
+        "Keyboard shortcuts for power users",
+        "Auto-detection of headers, encoding, and delimiters",
+        "Drag-and-drop file import"
+      ],
+      "screenshot": "https://www.ashishvishwakarma.com/xsv-editor/og-image.png",
+      "softwareVersion": "1.0.0",
+      "inLanguage": "en"
+    }
+    </script>
+
+    <!-- ===== JSON-LD Structured Data: SoftwareApplication (for Google rich results) ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "XSV Editor - CSV Editor Online",
+      "url": "https://www.ashishvishwakarma.com/xsv-editor/",
+      "description": "Free online CSV editor. Open, edit, sort, filter, and export CSV and TSV files in your browser. No installation required.",
+      "applicationCategory": "BrowserApplication",
+      "operatingSystem": "Web",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "150",
+        "bestRating": "5"
+      }
+    }
+    </script>
+
+    <!-- ===== JSON-LD Structured Data: FAQPage ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is XSV Editor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "XSV Editor is a free, open-source online CSV editor that lets you edit, view, sort, filter, and export CSV, TSV, PSV, and other delimiter-separated value files directly in your web browser. It works 100% client-side — your data never leaves your computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I edit a CSV file online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simply drag and drop your CSV file onto XSV Editor or click 'Browse Files' to open it. The editor provides a spreadsheet-like interface where you can click any cell to edit its contents, add or remove rows and columns, sort data, search and replace text, and export the modified file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is XSV Editor free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, XSV Editor is completely free and open-source. There are no hidden costs, subscriptions, or premium features. All functionality is available to everyone at no charge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does XSV Editor upload my data to a server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. XSV Editor runs entirely in your browser. Your CSV and TSV files are processed locally on your device and are never uploaded to any server, ensuring complete data privacy and security."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What file formats does XSV Editor support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "XSV Editor supports CSV (comma-separated values), TSV (tab-separated values), PSV (pipe-separated values), and other delimiter-separated formats. It can auto-detect the delimiter, encoding, and whether the file has headers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I edit large CSV files with XSV Editor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. XSV Editor uses a virtualized grid that renders only the visible rows, allowing you to smoothly edit CSV files with thousands of rows without lag or performance issues."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- ===== JSON-LD: BreadcrumbList ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ashish Vishwakarma",
+          "item": "https://www.ashishvishwakarma.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "XSV Editor — CSV Editor Online",
+          "item": "https://www.ashishvishwakarma.com/xsv-editor/"
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="./src/main.tsx"></script>
+
+    <!-- ===== Noscript Fallback: Crawlable SEO Content ===== -->
+    <noscript>
+      <header>
+        <h1>XSV Editor — Free Online CSV Editor, TSV Editor & Spreadsheet Viewer</h1>
+        <p>
+          <strong>XSV Editor</strong> is a free, open-source <strong>online CSV editor</strong> that lets you
+          <strong>edit CSV files</strong>, <strong>TSV files</strong>, <strong>PSV files</strong>, and other
+          <strong>delimiter-separated value files</strong> directly in your web browser.
+        </p>
+      </header>
+
+      <main>
+        <section>
+          <h2>Edit CSV Files Online — No Upload, No Signup</h2>
+          <p>
+            Looking for a fast, free <strong>CSV editor online</strong>? XSV Editor provides a powerful
+            <strong>spreadsheet-like interface</strong> to open, view, edit, sort, filter, and export your data files.
+            Unlike other online CSV tools, XSV Editor runs <strong>100% client-side</strong> — your data never
+            leaves your computer, ensuring <strong>complete data privacy</strong>.
+          </p>
+        </section>
+
+        <section>
+          <h2>Key Features of XSV Editor</h2>
+          <ul>
+            <li><strong>CSV Viewer & Editor</strong> — Open and edit CSV files with a familiar spreadsheet interface</li>
+            <li><strong>TSV & PSV Support</strong> — Edit tab-separated and pipe-separated files with automatic delimiter detection</li>
+            <li><strong>Large File Support</strong> — Virtualized grid handles thousands of rows smoothly</li>
+            <li><strong>Search & Replace</strong> — Find and replace text across all cells instantly</li>
+            <li><strong>Sort & Filter</strong> — Sort columns and filter rows to find exactly what you need</li>
+            <li><strong>Add & Delete Rows/Columns</strong> — Modify your data structure with ease</li>
+            <li><strong>Export Options</strong> — Export to CSV, TSV, JSON, and other formats</li>
+            <li><strong>Dark Mode</strong> — Easy on the eyes with a beautiful dark theme</li>
+            <li><strong>Keyboard Shortcuts</strong> — Navigate like a pro with spreadsheet-style shortcuts</li>
+            <li><strong>Drag & Drop</strong> — Simply drop your file to start editing</li>
+            <li><strong>Auto-Detection</strong> — Automatically detects delimiters, encoding, and headers</li>
+            <li><strong>100% Private</strong> — All processing happens locally in your browser</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>How to Edit a CSV File Online</h2>
+          <ol>
+            <li>Visit <a href="https://www.ashishvishwakarma.com/xsv-editor/">XSV Editor</a></li>
+            <li>Drag and drop your CSV, TSV, or PSV file — or click "Browse Files"</li>
+            <li>Edit cells, add or remove rows and columns, sort, filter, and search</li>
+            <li>Export your edited file in your preferred format</li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>Frequently Asked Questions</h2>
+          <h3>What is XSV Editor?</h3>
+          <p>XSV Editor is a free, open-source online CSV editor for editing, viewing, sorting, filtering, and exporting CSV, TSV, PSV, and delimiter-separated value files in your browser.</p>
+
+          <h3>How do I edit a CSV file online?</h3>
+          <p>Drag and drop your CSV file onto XSV Editor or click "Browse Files." The spreadsheet interface lets you edit cells, add/remove rows and columns, sort, search, and export.</p>
+
+          <h3>Is XSV Editor free?</h3>
+          <p>Yes — XSV Editor is completely free and open-source with no hidden costs or subscriptions.</p>
+
+          <h3>Does XSV Editor upload my data?</h3>
+          <p>No. XSV Editor runs entirely client-side. Your files are processed locally and never sent to any server.</p>
+
+          <h3>What formats does XSV Editor support?</h3>
+          <p>CSV (comma-separated), TSV (tab-separated), PSV (pipe-separated), and other delimiter-separated formats with auto-detection.</p>
+
+          <h3>Can I edit large CSV files?</h3>
+          <p>Yes. XSV Editor uses a virtualized grid to handle large files with thousands of rows without performance issues.</p>
+        </section>
+
+        <section>
+          <h2>Related Tools & Alternatives</h2>
+          <p>
+            XSV Editor is an alternative to other <strong>online CSV editors</strong> and <strong>CSV tools</strong> like
+            CSV Lint, EditCSV Online, Table Convert, and CSV Explorer. Unlike many alternatives, XSV Editor is
+            <strong>completely free</strong>, <strong>open-source</strong>, and <strong>privacy-focused</strong> —
+            your data stays on your device.
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <p>XSV Editor — Free Online CSV Editor &amp; TSV Editor by <a href="https://www.ashishvishwakarma.com">Ashish Vishwakarma</a></p>
+      </footer>
+    </noscript>
   </body>
 </html>

@@ -136,13 +136,31 @@ export default function EmptyState() {
             <Upload size={32} color="white" />
           </div>
 
-          <div style={{ textAlign: 'center' }}>
-            <h2 style={{ fontSize: 22, fontWeight: 600, marginBottom: 8, color: 'var(--text-primary)' }}>
-              Drop your file here
-            </h2>
+          <div style={{ textAlign: 'center', maxWidth: 580 }}>
+            <div style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: 6,
+              padding: '4px 12px',
+              borderRadius: '9999px',
+              background: 'var(--accent-glow)',
+              border: '1px solid var(--border-accent)',
+              fontSize: 12,
+              fontWeight: 500,
+              color: 'var(--accent-primary)',
+              marginBottom: 12,
+            }}>
+              <span>🔒 100% Client-Side Privacy</span>
+              <span>•</span>
+              <span>No Server Upload</span>
+            </div>
+
+            <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 8, color: 'var(--text-primary)', letterSpacing: '-0.02em', lineHeight: 1.25 }}>
+              Free Online CSV Editor &amp; Spreadsheet Viewer
+            </h1>
             <p style={{ color: 'var(--text-secondary)', fontSize: 14, lineHeight: 1.5 }}>
-              Supports CSV, TSV, PSV, TXT, TAB files with auto-detection<br />
-              of delimiters, encoding, and headers
+              Drag &amp; drop any <strong>CSV</strong>, <strong>TSV</strong>, <strong>PSV</strong>, or delimiter-separated text file.<br />
+              Auto-detects delimiters, headers, and encoding with spreadsheet-grade speed.
             </p>
           </div>
 
@@ -152,11 +170,44 @@ export default function EmptyState() {
             onClick={(e) => { e.stopPropagation(); fileInputRef.current?.click(); }}
           >
             <FileSpreadsheet size={16} />
-            Browse Files
+            Browse Files (.csv, .tsv, .psv, .txt)
           </button>
 
-          <div style={{ marginTop: 12, borderTop: '1px solid var(--border-subtle)', paddingTop: 20, width: '100%', maxWidth: 520 }}>
-            <p style={{ fontSize: 12, fontWeight: 600, color: 'var(--text-tertiary)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: 12, textAlign: 'center' }}>
+          {/* Feature highlights for SEO and user discovery */}
+          <div style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: 8,
+            justifyContent: 'center',
+            maxWidth: 560,
+            marginTop: 4,
+          }}>
+            {[
+              '⚡ Virtualized Large Datasets',
+              '🔍 Search & Replace',
+              '📊 Sort & Filter',
+              '↔️ Add/Delete Rows & Cols',
+              '💾 Export to CSV, TSV & JSON',
+            ].map((feat, i) => (
+              <span
+                key={i}
+                style={{
+                  fontSize: 11,
+                  padding: '3px 10px',
+                  borderRadius: 'var(--radius-sm)',
+                  background: 'var(--bg-glass)',
+                  border: '1px solid var(--border-subtle)',
+                  color: 'var(--text-tertiary)',
+                  fontWeight: 500,
+                }}
+              >
+                {feat}
+              </span>
+            ))}
+          </div>
+
+          <div style={{ marginTop: 8, borderTop: '1px solid var(--border-subtle)', paddingTop: 16, width: '100%', maxWidth: 540 }}>
+            <p style={{ fontSize: 12, fontWeight: 600, color: 'var(--text-tertiary)', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: 10, textAlign: 'center' }}>
               <Sparkles size={12} style={{ display: 'inline', verticalAlign: 'middle', marginRight: 4 }} />
               Or try a sample dataset
             </p>
@@ -165,7 +216,7 @@ export default function EmptyState() {
                 <button
                   key={i}
                   className="glass-button"
-                  style={{ flexDirection: 'column', alignItems: 'flex-start', padding: '12px 16px', borderRadius: 'var(--radius-md)', minWidth: 150 }}
+                  style={{ flexDirection: 'column', alignItems: 'flex-start', padding: '10px 14px', borderRadius: 'var(--radius-md)', minWidth: 150 }}
                   onClick={(e) => { e.stopPropagation(); handleLoadSample(i); }}
                 >
                   <span style={{ display: 'flex', alignItems: 'center', gap: 6, fontWeight: 600, fontSize: 13 }}>

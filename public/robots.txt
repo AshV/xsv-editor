@@ -1,0 +1,8 @@
+# Robots.txt for XSV Editor
+# https://www.ashishvishwakarma.com/xsv-editor/
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.ashishvishwakarma.com/xsv-editor/sitemap.xml
