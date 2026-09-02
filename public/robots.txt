@@ -4,5 +4,9 @@
 User-agent: *
 Allow: /
 
+# Host
+Host: https://www.ashishvishwakarma.com
+
 # Sitemap
 Sitemap: https://www.ashishvishwakarma.com/xsv-editor/sitemap.xml
+

@@ -4,24 +4,16 @@
   "description": "Free online CSV editor with spreadsheet-like navigation. Edit, view, sort, filter, and export CSV, TSV, PSV files in your browser. 100% client-side privacy.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0f0f14",
+  "background_color": "#0c0e14",
   "theme_color": "#863bff",
   "categories": ["utilities", "productivity"],
   "icons": [
     {
       "src": "./favicon.svg",
       "type": "image/svg+xml",
-      "sizes": "any"
-    },
-    {
-      "src": "./favicon-32x32.png",
-      "type": "image/png",
-      "sizes": "32x32"
-    },
-    {
-      "src": "./apple-touch-icon.png",
-      "type": "image/png",
-      "sizes": "180x180"
+      "sizes": "any",
+      "purpose": "any maskable"
     }
   ]
 }
+
